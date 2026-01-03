@@ -1,0 +1,9 @@
+What method is used to input text in the text field? 
+WebElement textField = driver.findElement(By.id("textFieldId"));
+textField.sendKeys(" Text ");
+Write selenium statement to findelement in a page using cssselector,id,name etc.,
+WebElement element = driver.findElement(By.id("elementId"));
+WebElement element = driver.findElement(By.name("elementName"));
+WebElement element = driver.findElement(By.cssSelector(".className")); 
+WebElement element2 = driver.findElement(By.cssSelector("#idName"));   
+WebElement element3 = driver.findElement(By.cssSelector("input[name='username']"));
